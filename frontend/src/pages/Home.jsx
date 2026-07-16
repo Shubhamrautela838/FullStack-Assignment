@@ -15,10 +15,19 @@ import WhyChooseUs from '../components/Whychooseus/Whychooseus'
 import HallOfFame from '../components/Halloffame/HallOfFame'
 import Footer from '../components/Footer/Footer'
 
+
+
+
+
+
+
+
+
 const Home = () => {
   return (
    <div className="flex flex-col ">
-         <Navbar />
+       
+        <Navbar />
    
         <SecondSection/>
         <AboutSection/>
@@ -32,6 +41,11 @@ const Home = () => {
         <WhyChooseUs/>
         <Testimonials/>
         <Footer/>
+      
+
+       
+       
+        
         
        </div>
   );

@@ -16,8 +16,23 @@ const Navbar = () => {
         {/* Nav Links - desktop me dikhega, mobile me chupaenge */}
         <ul className="hidden md:flex items-center gap-6 lg:gap-10">
           <li><a href="#" className="text-white text-sm font-semibold tracking-widest hover:text-gray-300">HOME</a></li>
-          <li><a href="#" className="text-white text-sm font-semibold tracking-widest hover:text-gray-300">SERVICES</a></li>
-          <li><a href="#" className="text-white text-sm font-semibold tracking-widest hover:text-gray-300">PORTFOLIO</a></li>
+           <li>
+  <Link
+    to="/services"
+    className="text-white text-sm font-semibold tracking-widest hover:text-gray-300"
+  >
+    SERVICES
+  </Link>
+</li>
+         
+           <li>
+  <Link
+    to="/portfolio"
+    className="text-white text-sm font-semibold tracking-widest hover:text-gray-300"
+  >
+    PORTFOLIO
+  </Link>
+</li>
           
   <li>
   <Link
