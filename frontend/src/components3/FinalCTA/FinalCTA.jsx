@@ -2,7 +2,7 @@ import React from "react";
 
 const FinalCTA = () => {
   return (
-    <section className="relative overflow-hidden bg-[#0E1714] py-24 lg:py-32">
+    <section className="relative overflow-hidden bg-[#0E1714] py-24 lg:py-[100px]">
 
       {/* Background Glow */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,#1B3A33_0%,#0E1714_65%)] opacity-70"></div>
@@ -10,7 +10,7 @@ const FinalCTA = () => {
       {/* Optional Vertical Light */}
       <div className="absolute left-1/2 top-0 h-40 w-[2px] -translate-x-1/2 bg-gradient-to-b from-white via-[#7ED1B2] to-transparent opacity-70"></div>
 
-      <div className="relative max-w-7xl mx-auto px-6">
+      <div className="relative max-w-7xl mx-auto px-6 lg:[128px]">
 
         {/* Content */}
         <div className="max-w-5xl mx-auto text-center">
@@ -47,11 +47,12 @@ const FinalCTA = () => {
           {/* Description */}
    <p
   className="
-    mt-8
+    mt-6
     mx-auto
     text-center
     font-space
     text-[#EDFFDF]
+    
     text-base
     sm:text-lg
     lg:text-[20px]
@@ -68,7 +69,7 @@ const FinalCTA = () => {
 
           <div
             className="
-              mt-14
+              mt-6
               flex
               flex-col
               sm:flex-row

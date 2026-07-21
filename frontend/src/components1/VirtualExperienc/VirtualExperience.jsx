@@ -18,12 +18,12 @@ const galleryImages = [
 
 const VirtualExperience = () => {
   return (
-    <section className="w-full bg-[#090B2D] py-16 md:py-20 lg:py-[72px]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+    <section className="w-full bg-[#161A33] py-16 md:py-20 lg:pt-[72px] lg:pb-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-[51px]">
 
         {/* Heading */}
 
-        <div className="max-w-[764px] mx-auto text-center">
+        <div className="max-w-[764px] mx-auto text-center ">
 
           <h2
             className="
@@ -41,14 +41,14 @@ const VirtualExperience = () => {
 
           <p
             className="
-              mt-4
+              mt-2
               font-inter
               font-normal
               text-[16px]
               md:text-[17px]
               lg:text-[18px]
               leading-[100%]
-              text-[#D7D9E5]
+              text-[#C5C5D9]
               max-w-[720px]
               mx-auto
             "
@@ -61,34 +61,35 @@ const VirtualExperience = () => {
 
         {/* Gallery */}
 
-        <div
-          className="
-            mt-16
-            grid
-            grid-cols-1
-            sm:grid-cols-2
-            lg:grid-cols-3
-            gap-6
-            justify-items-center
-          "
-        >
+       <div
+  className="
+    mt-16
+    grid
+    grid-cols-1
+    sm:grid-cols-2
+    lg:grid-cols-3
+    gap-6
+    justify-center
+  "
+>
           {galleryImages.map((image, index) => (
             <div
               key={index}
-              className="
-                w-full
-                max-w-[430px]
-                h-[250px]
-                sm:h-[270px]
-                lg:w-[430px]
-                lg:h-[300px]
-                rounded-lg
-                overflow-hidden
-                border
-                border-white/10
-                bg-[#11163A]
-                group
-              "
+               className="
+    w-full
+    max-w-[430px]
+    h-[250px]
+    sm:h-[270px]
+    lg:h-[300px]
+    mx-auto
+    rounded-lg
+    overflow-hidden
+    border
+    border-white/10
+    bg-[#11163A]
+    group
+  "
+              
             >
               <img
                 src={image}

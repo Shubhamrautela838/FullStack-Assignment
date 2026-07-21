@@ -3,23 +3,21 @@ import { Quote } from "lucide-react";
 
 const Test = () => {
   return (
-    <section className="bg-[#0E1714] py-16 sm:py-20 lg:py-32">
-      <div className="max-w-7xl mx-auto px-5 sm:px-6 flex justify-center">
+    <section className="bg-[#0E1714] py-16 sm:py-20 lg:py-[128px]">
+     <div className="max-w-7xl mx-auto px-5 sm:px-6 flex justify-center">
         
         {/* Testimonial Card */}
-        <div
-          className="
-            w-full
-            max-w-[480px]
-            lg:w-[480px]
-            rounded-3xl
-            bg-[#F5F5F0]
-            p-6
-            sm:p-8
-            lg:p-14
-            shadow-lg
-          "
-        >
+       <div
+  className="
+    w-[clamp(380px,32vw,480px)]
+    rounded-3xl
+    bg-[#F5F5F0]
+    p-6
+    sm:p-8
+    lg:p-14
+    shadow-lg
+  "
+>
           {/* Quote Icon */}
           <Quote
             size={20}

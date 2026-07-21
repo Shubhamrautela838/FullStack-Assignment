@@ -21,9 +21,9 @@ const stats = [
 
 const Results = () => {
   return (
-    <section className="w-full bg-[#0E1714] border-t border-[#24302B] py-20 lg:py-24">
+    <section className="w-full bg-[#0E1714] border-t border-[#24302B] py-20 lg:pt-24 lg:pb-[89px]">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-[183px]">
 
         {/* Heading */}
 
@@ -51,7 +51,7 @@ const Results = () => {
             grid-cols-1
             sm:grid-cols-2
             lg:grid-cols-4
-            gap-6
+            gap-[34px]
           "
         >
           {stats.map((item, index) => (

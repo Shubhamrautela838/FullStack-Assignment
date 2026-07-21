@@ -6,9 +6,9 @@ import bottomImage from "../../assets/component2Images/story2.png";
 
 const StoryGallery = () => {
   return (
-    <section className="w-full bg-[#0E1714] py-16 lg:py-24">
+    <section className="w-full bg-[#0E1714] py-16 lg:py-[93px]">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[48px]">
 
         {/* Main Two Column Layout */}
 
@@ -16,9 +16,9 @@ const StoryGallery = () => {
   className="
     grid
     grid-cols-1
-    lg:grid-cols-[850px_540px]
+    lg:grid-cols-[1.55fr_1fr]
     gap-10
-    lg:gap-12
+    lg:gap-[53px]
     items-start
   "
 >
@@ -48,7 +48,7 @@ const StoryGallery = () => {
 
               <p
                 className="
-                  mt-4
+                  mt-2
                   max-w-[672px]
                   font-space
                   text-[#C0C8C4]
@@ -64,14 +64,14 @@ const StoryGallery = () => {
 
             {/* Large Preview Image */}
 
-            <div className="mt-10 lg:mt-12">
+            <div className="mt-2 lg:mt-3">
 
               <img
                 src={leftImage}
                 alt="Game Story"
                 className="
                   w-full
-                  lg:w-[850px]
+                  
                   h-[260px]
                   sm:h-[420px]
                   lg:h-[558px]
@@ -90,7 +90,7 @@ const StoryGallery = () => {
             className="
               flex
               flex-col
-              gap-8
+              gap-9
             "
           >
                         {/* Top Image */}
@@ -102,10 +102,10 @@ const StoryGallery = () => {
   alt="Garage"
   className="
     w-full
-    lg:w-[580px]
+    
     h-[220px]
     sm:h-[280px]
-    lg:h-[350px]
+    lg:h-[336px]
     rounded-[24px]
     object-cover
   "
@@ -121,10 +121,10 @@ const StoryGallery = () => {
   alt="Garage"
   className="
     w-full
-    lg:w-[580px]
+   
     h-[220px]
     sm:h-[280px]
-    lg:h-[350px]
+    lg:h-[336px]
     rounded-[24px]
     object-cover
   "

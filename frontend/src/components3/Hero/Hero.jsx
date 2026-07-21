@@ -19,11 +19,11 @@ const Hero = () => {
         <img
           src={logo}
           alt="Logo"
-          className="w-14 h-14 lg:w-[65px] lg:h-[65px]"
+          className="mt-4 w-14 h-14 lg:w-[65px] lg:h-[65px]"
         />
 
         {/* Left Content */}
-        <div className="mt-10 max-w-[673px]">
+        <div className="mt-6 max-w-[673px]">
 
           {/* Heading + Subheading */}
           <div>
@@ -60,10 +60,10 @@ const Hero = () => {
 
          <div
   className="
-    mt-8
+    mt-6
     w-full
     lg:w-[500px]
-    text-[#E8E8E8]
+    text-[#D6EED9]
     font-space
     text-[16px]
     lg:text-[18px]
@@ -82,12 +82,12 @@ const Hero = () => {
               digital asset.
             </p>
 
-            <p className="mt-6">
+            <p className="mt-4">
               Developed by Abhiwan, the goal was to create a metaverse racing
               experience that combines:
             </p>
 
-            <ul className="mt-2 list-disc ml-6 space-y-2">
+            <ul className="mt-2 list-disc ml-6 space-y-0">
               <li>Immersive voxel-style 3D environments</li>
               <li>NFT-powered vehicle ownership</li>
               <li>Community-driven gameplay</li>
@@ -97,7 +97,7 @@ const Hero = () => {
 
           {/* Button */}
 
-          <div className="mt-4">
+          <div className="mt-2">
 
             <button
               className="

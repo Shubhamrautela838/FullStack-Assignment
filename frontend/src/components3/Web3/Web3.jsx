@@ -25,7 +25,7 @@ const steps = [
 
 const Web3 = () => {
   return (
-    <section className="w-full bg-[#0E1714] border-t border-[#24302B] py-20 lg:py-32">
+    <section className="w-full bg-[#0E1714] border-t border-[#24302B] py-20 lg:py-[128px]">
 
       {/* Main Container */}
 

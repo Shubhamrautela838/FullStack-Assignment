@@ -28,7 +28,7 @@ const features = [
 
 const ProjectEcosystem = () => {
   return (
-    <section className="w-full bg-black py-20 lg:py-[80px]">
+    <section className="w-full  py-20 lg:py-[79px] bg-[#0D112C]">
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-10">
 
         {/* Heading */}
@@ -62,6 +62,8 @@ const ProjectEcosystem = () => {
             md:grid-cols-2
             xl:grid-cols-3
             gap-8
+            mt-16
+            
           "
         >
           {features.map((item, index) => {
@@ -87,7 +89,7 @@ const ProjectEcosystem = () => {
               >
                 {/* Icon */}
 
-                <div className="mb-8">
+                <div className="mt-8">
                   <Icon
                     size={30}
                     strokeWidth={1.8}
@@ -107,6 +109,7 @@ const ProjectEcosystem = () => {
     leading-[32px]
     text-white
     whitespace-pre-line
+    mt-4
   "
 >
                   {item.title}

@@ -50,7 +50,7 @@ const ProjectOverview = () => {
               Main Content
         ========================= */}
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div className="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-6">
 
           {/* =========================
                 Left Preview Card
@@ -90,7 +90,8 @@ const ProjectOverview = () => {
                   left-0
                   w-full
                   p-8
-                  lg:p-10
+                  lg:px-10
+                  lg:py-10
                 "
               >
 
@@ -110,7 +111,7 @@ const ProjectOverview = () => {
                   className="
                     mt-3
                     font-space
-                    text-white/75
+                    text-[#C0C4C8]
                     text-[16px]
                     leading-6
                   "
@@ -172,7 +173,7 @@ const ProjectOverview = () => {
                     font-space
                     text-[16px]
                     leading-6
-                    text-white/70
+                    text-[#C0C4C8]
                   "
                 >
                   {card.description}

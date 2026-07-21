@@ -51,7 +51,7 @@ const features = [
 
 const EngineeredSection = () => {
   return (
-    <section className="w-full bg-black py-20 lg:py-32">
+    <section className="w-full bg-black py-20 lg:py-[128px]">
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
 
@@ -75,7 +75,7 @@ const EngineeredSection = () => {
 
           <p
             className="
-              mt-6
+              mt-4
               font-space
               text-base
               leading-7
@@ -90,7 +90,7 @@ const EngineeredSection = () => {
 
         {/* Logo */}
 
-        <div className="mt-16">
+        <div className="mt-24">
 
           <img
             src={earthLogo}
@@ -102,7 +102,7 @@ const EngineeredSection = () => {
 
         {/* Cards */}
 
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+        <div className="mt-24 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
 
           {features.map((feature, index) => {
 
@@ -139,13 +139,7 @@ const EngineeredSection = () => {
                 {/* Title */}
 
                 <h3
-                  className="
-                    mt-6
-                    font-space
-                    font-bold
-                    text-base
-                    text-[#D8E6E0]
-                  "
+                 className="mt-10 font-space-grotesk text-base font-bold leading-6 text-[#D8E6E0]"
                 >
                   {feature.title}
                 </h3>
@@ -153,13 +147,7 @@ const EngineeredSection = () => {
                 {/* Description */}
 
                 <p
-                  className="
-                    mt-5
-                    font-space
-                    text-base
-                    leading-8
-                    text-[#C0C8C4]
-                  "
+                  className="mt-10 font-space-grotesk text-base font-normal leading-6 text-[#C0C8C4]"
                 >
                   {feature.description}
                 </p>

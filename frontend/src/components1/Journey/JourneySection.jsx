@@ -1,9 +1,10 @@
 import React from "react";
 
-import img1 from "../../assets/component1Images/j1.png";
-import img2 from "../../assets/component1Images/j2.png";
-import img3 from "../../assets/component1Images/j3.gif";
-import img4 from "../../assets/component1Images/j4.png";
+import journey1 from "../../assets/component1Images/j1.png";
+import journey2 from "../../assets/component1Images/j2.png";
+import journey3 from "../../assets/component1Images/j3.gif";
+import journey4 from "../../assets/component1Images/j4.png";
+
 
 const journeyData = [
   {
@@ -11,331 +12,200 @@ const journeyData = [
     title: "Concept & Planning",
     description:
       "Defining the architectural vision and spatial goals.",
-    image: img1,
+    image: journey1,
   },
   {
     step: "02",
     title: "3D Creation",
     description:
       "Transforming blueprints into high-fidelity models.",
-    image: img2,
+    image: journey2,
   },
   {
     step: "03",
     title: "Optimization",
     description:
       "Ensuring high performance and visual fidelity.",
-    image: img3,
+    image: journey3,
   },
   {
     step: "04",
-    title: "VR Integration & Final Launch",
+    title: "VR Integration and Final Launch",
     description:
       "Developing the interactive spatial experience.",
-    image: img4,
+    image: journey4,
   },
 ];
 
 const JourneySection = () => {
   return (
-   
+    <section className="w-full bg-[#1D213A] py-16 md:py-18 lg:pt-[78px] lg:pb-[144px]">
 
-    <section className="w-full bg-[#1D213A] py-20 lg:py-[78px]">
-      <div className="max-w-[1440px] mx-auto px-5 lg:px-10">
+      {/* Main Container */}
+     <div className="max-w-[1670px] mx-auto px-5 md:px-8 lg:px-12 xl:px-16 2xl:px-[115px]">
 
         {/* Heading */}
+        <h2 className="text-white text-center text-4xl md:text-5xl lg:text-6xl font-semibold mb-14
+md:mb-16
+lg:mb-20">
+          The Journey
+        </h2>
 
-        <div className="flex justify-center mb-16">
-
-          <h2
-            className="
-              font-playfair
-              text-white
-              text-[36px]
-              md:text-[42px]
-              lg:text-[48px]
-              font-semibold
-              leading-[57.6px]
-              text-center
-            "
-          >
-            The Journey
-          </h2>
-
-        </div>
-
-        {/* Desktop */}
-
-        <div className="hidden lg:block relative lg:ml-8 px-20">
-
-          {/* Timeline */}
-
-          <div
-            className="
-              absolute
-              left-[7.8%]
-              top-[36px]
-              bottom-[36px]
-              w-[4px]
-              bg-[#5FAEFF]
-              rounded-full
-            "
-          />
-
-          <div className="space-y-12">
-                      {journeyData.map((item, index) => (
-            <div
-              key={item.step}
-              className="relative h-[308px] flex items-center"
-            >
-              {/* Timeline Circle */}
-
-              <div
-                className="
-                  absolute
-                  left-0
-                  top-1/2
-                  -translate-y-1/2
-                  z-20
-                "
-              >
-                <div
-                  className="
-                    w-[72px]
-                    h-[72px]
-                    rounded-full
-                    border
-                    border-[#5FAEFF]
-                    bg-[#090B2D]
-                    flex
-                    items-center
-                    justify-center
-                    font-inter
-                    text-[22px]
-                    font-medium
-                    text-[#5FAEFF]
-                  "
-                >
-                  {item.step}
-                </div>
-              </div>
-
-              {/* Content */}
-
-              <div
-                className="
-                  ml-[108px]
-                  w-full
-                  flex
-                  items-center
-                  
-                  gap-18
-                "
-              >
-                {/* Card */}
-
-                <div
-                  className="
-                    w-[440px]
-                    h-[162px]
-                    rounded-2xl
-                    border
-                    border-[#3B4678]
-                    bg-[#0F1436]
-                    p-8
-                    flex
-                    flex-col
-                    justify-center
-                    flex-shrink-0
-                  "
-                >
-                  {/* Step */}
-
-                  <span
-                    className="
-                      font-inter
-                      text-[16px]
-                      leading-[24px]
-                      text-[#8FA9FF]
-                    "
-                  >
-                    Step {item.step}
-                  </span>
-
-                  {/* Title */}
-
-                  <h3
-                    className="
-                      mt-2
-                      font-playfair
-                      font-normal
-                      text-[24px]
-                      leading-[32px]
-                      text-white
-                    "
-                  >
-                    {item.title}
-                  </h3>
-
-                  {/* Description */}
-
-                  <p
-                    className="
-                      mt-4
-                      w-[300px]
-                      font-inter
-                      text-[16px]
-                      leading-[24px]
-                      text-[#D2D7EA]
-                    "
-                  >
-                    {item.description}
-                  </p>
-                </div>
-
-                {/* Image */}
-
-                <div
-                  className="
-                    w-[604px]
-                    h-[308px]
-                    rounded-xl
-                    overflow-hidden
-                    border
-                    border-[#3B4678]
-                    flex-shrink-0
-                  "
-                >
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    className="
-                      w-full
-                      h-full
-                      object-cover
-                    "
-                  />
-                </div>
-              </div>
-            </div>
-          ))}
-                  </div>
-                  </div>
-
-        {/* ==========================
-            Mobile / Tablet Layout
-        =========================== */}
-
-        <div className="lg:hidden relative">
+        {/* Timeline Container */}
+        <div className="relative flex flex-col items-center">
 
           {/* Vertical Line */}
+   
 
-          <div className="absolute left-5 top-8 bottom-8 w-[2px] bg-[#5FAEFF]" />
+          {/* Timeline Items */}
+  <div className="relative space-y-12 md:space-y-16 lg:space-y-[49px]">
 
-          <div className="space-y-12">
+  {/* Vertical Line */}
+  <div
+    className="
+      hidden
+      lg:block
+      absolute
+      top-0
+      bottom-0
+      left-[42px]
+      w-[2px]
+      bg-[#6FC4FF]
+    "
+  ></div>
 
-            {journeyData.map((item) => (
+            {journeyData.map((item, index) => (
 
               <div
-                key={item.step}
-                className="relative pl-16"
+                key={index}
+             className="
+flex
+flex-col
+lg:flex-row
+items-center
+justify-center
+w-full
+gap-1
+md:gap-10
+lg:gap-[49px]
+"
               >
 
-                {/* Number */}
+                {/* Timeline Circle */}
+                <div className="hidden lg:flex w-[84px] justify-center relative z-10">
 
-                <div
-                  className="
-                    absolute
-                    left-0
-                    top-3
-                    w-10
-                    h-10
+                  <div
+                    className="
+                    w-14
+                    h-14
                     rounded-full
                     border
-                    border-[#5FAEFF]
-                    bg-[#090B2D]
+                    bg-[#1B1F2B]
+                    border-[0.96px]
+                      border-[#8DC8FF]
+                     shadow-[0px_0px_19.2px_0px_#33B1FF33]
                     flex
                     items-center
                     justify-center
-                    text-[#5FAEFF]
+                    text-[#8CCFFF]
+                    text-2xl
                     font-semibold
-                    text-[16px]
                   "
-                >
-                  {item.step}
+                  >
+                    {item.step}
+                  </div>
+
                 </div>
 
                 {/* Card */}
-
                 <div
-                  className="
-                    rounded-2xl
-                    border
-                    border-[#3B4678]
-                    bg-[#0F1436]
-                    p-6
-                  "
+                 className="
+w-full
+max-w-[440px]
+lg:flex-[0_1_440px]
+min-h-[162px]
+bg-[#2D3148]
+border
+border-[#454B6A]
+rounded-2xl
+p-5
+sm:p-6
+lg:p-8
+flex
+flex-col
+justify-center
+
+
+"
                 >
 
-                  <span
-                    className="
-                      font-inter
-                      text-[#8FA9FF]
-                      text-[15px]
-                    "
-                  >
-                    Step {item.step}
-                  </span>
+                  {/* Step */}
+                  <div className="w-full mb-3">
+                    <p className="
+  font-inter
+  font-normal
+  text-[16px]
+  leading-[24px]
+  tracking-[0px]
+  align-middle
+  text-[#BBC3FF]
+">
+                      Step {item.step}
+                    </p>
+                  </div>
 
-                  <h3
-                    className="
-                      mt-2
-                      font-playfair
-                      text-white
-                      text-[24px]
-                      leading-[32px]
-                      font-normal
-                    "
-                  >
-                    {item.title}
-                  </h3>
+                  {/* Title */}
+                  <div className="w-full mb-2">
+                   <h3 className=" font-playfair
+  font-normal
+  text-[24px]
+  leading-[32px]
+  tracking-normal
+  align-middle
+  text-white">
+                      {item.title}
+                    </h3>
+                  </div>
 
-                  <p
-                    className="
-                      mt-4
-                      max-w-[300px]
-                      font-inter
-                      text-[16px]
-                      leading-[24px]
-                      text-[#D2D7EA]
-                    "
-                  >
-                    {item.description}
-                  </p>
+                  {/* Description */}
+                  <div className="w-full mt-2">
+                    <p     className="
+  font-inter
+  font-normal
+  text-[16px]
+  leading-[24px]
+  tracking-normal
+  align-middle
+  text-[#C5C5D9]
+">
+
+                      {item.description}
+                    </p>
+                  </div>
 
                 </div>
 
                 {/* Image */}
-
                 <div
-                  className="
-                    mt-5
-                    overflow-hidden
-                    rounded-xl
-                    border
-                    border-[#3B4678]
-                  "
+                className="
+w-full
+max-w-[604px]
+lg:flex-[1_1_604px]
+h-[220px]
+sm:h-[240px]
+md:h-[270px]
+lg:h-[308px]
+rounded-xl
+overflow-hidden
+border
+border-[#4A4F70]
+"
                 >
 
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="
-                      w-full
-                      h-[220px]
-                      sm:h-[280px]
-                      object-cover
-                    "
+                    className="w-full h-full object-cover"
                   />
 
                 </div>

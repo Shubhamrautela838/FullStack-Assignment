@@ -18,22 +18,13 @@ const stats = [
 
 const QuantifiableImpact = () => {
   return (
-    <section className="w-full bg-[#090B2D] py-[60px]">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
+    <section className="w-full bg-[#080B27] py-[60px]">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
 
         {/* Heading */}
 
         <h2
-          className="
-            font-playfair
-            text-white
-            text-center
-            font-semibold
-            text-[36px]
-            md:text-[42px]
-            lg:text-[48px]
-            leading-[57.6px]
-          "
+         className="font-playfair text-[48px] font-semibold leading-[57.6px] tracking-normal text-center text-white"
         >
           Quantifiable Impact
         </h2>
@@ -57,39 +48,31 @@ const QuantifiableImpact = () => {
             <div
               key={index}
               className="
-                h-[202px]
-                rounded-lg
-                border
-                border-[#24306A]
-                bg-[#11153B]
-                flex
-                flex-col
-                items-center
-                justify-center
-                px-10
-                text-center
-              "
+w-full
+max-w-[432px]
+min-h-[202px]
+rounded-lg
+border
+bg-[#0D112C]
+p-6
+md:p-10
+backdrop-blur-[20px]
+col-span-1
+[border-image:linear-gradient(90deg,rgba(255,255,255,0.1)_0%,rgba(91,124,255,0.3)_100%)_1]
+ flex
+              flex-col
+              items-center
+              justify-center
+"
             >
               <h3
-                className="
-                  font-playfair
-                  font-bold
-                  text-[#5F79FF]
-                  text-[60px]
-                  leading-none
-                "
+               className="font-playfair text-[60px] font-bold leading-none text-center text-[#617FFF]"
               >
                 {item.value}
               </h3>
 
               <p
-                className="
-                  mt-5
-                  font-inter
-                  text-[16px]
-                  leading-6
-                  text-[#D6D8E5]
-                "
+               className="mt-4 font-inter text-base font-normal leading-6 text-center text-[#C5C5D9]"
               >
                 {item.title}
               </p>
@@ -98,20 +81,25 @@ const QuantifiableImpact = () => {
 
           {/* Bottom Left Big Card */}
 
-          <div
-            className="
-              xl:col-span-2
-              h-[229px]
-              rounded-lg
-              border
-              border-[#24306A]
-              bg-[#11153B]
-              px-10
-              flex
-              flex-col
-              justify-center
-            "
-          >
+         <div
+  className="
+    xl:col-span-2
+    h-[229px]
+    rounded-lg
+    border
+    px-10
+    flex
+    flex-col
+    justify-center
+    items-center
+    text-center
+    lg:items-start
+    lg:text-left
+    bg-[#0D112C]
+    [border-image:linear-gradient(90deg,rgba(255,255,255,0.1)_0%,rgba(91,124,255,0.3)_100%)_1]
+    backdrop-blur-[20px]
+  "
+>
             <h3
               className="
                 font-playfair
@@ -126,11 +114,8 @@ const QuantifiableImpact = () => {
 
             <p
               className="
-                mt-5
-                font-inter
-                text-[16px]
-                leading-6
-                text-[#D6D8E5]
+                mt-4
+               font-inter text-base font-normal leading-6  text-[#C5C5D9]
               "
             >
               Users Preferred VR over Traditional Models
@@ -144,8 +129,9 @@ const QuantifiableImpact = () => {
               h-[229px]
               rounded-lg
               border
-              border-[#24306A]
-              bg-[#11153B]
+             bg-[#0D112C]
+              [border-image:linear-gradient(90deg,rgba(255,255,255,0.1)_0%,rgba(91,124,255,0.3)_100%)_1]
+              backdrop-blur-[20px]
               flex
               flex-col
               items-center
@@ -164,25 +150,17 @@ const QuantifiableImpact = () => {
             </div>
 
             <h3
-              className="
-                mt-8
-                font-playfair
-                font-bold
-                text-[#5F79FF]
-                text-[46px]
-                leading-none
-              "
+              
+               
+                className=" mt-8 font-playfair text-[36px] font-bold leading-none tracking-normal text-center text-[#617FFF]"
+              
             >
               4.7 Rating
             </h3>
 
             <p
               className="
-                mt-5
-                font-inter
-                text-[16px]
-                leading-6
-                text-[#D6D8E5]
+               mt-4 font-inter text-base font-normal leading-6 text-center text-[#C5C5D9]
               "
             >
               UX Satisfaction Score

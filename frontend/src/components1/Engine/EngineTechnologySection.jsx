@@ -48,12 +48,12 @@ const EngineTechnologySection = () => {
   return (
     
 
-    <section className="w-full bg-[#080B27] py-16 md:py-20 lg:py-[60px]">
+    <section className="w-full bg-[#080B27] py-16 md:py-20 lg:py-[79px]">
      {/* =========================
       Challenge & Solution
 ========================= */}
 
-<div className="mt-20 lg:mt-24 px-5 sm:px-8 lg:px-10">
+<div className="px-5 sm:px-8 lg:px-10">
 
   <div
     className="
@@ -80,12 +80,12 @@ const EngineTechnologySection = () => {
         bg-[#242844]
        
 
-        px-8
-        py-10
-        sm:px-12
-        sm:py-12
-        lg:px-16
-        lg:py-16
+       px-6
+py-8
+sm:px-10
+sm:py-10
+lg:px-16
+lg:py-16
       "
     >
       {/* Pink Glow */}
@@ -166,6 +166,7 @@ const EngineTechnologySection = () => {
       </div>
 
     </div>
+    
 
     {/* ================= Right Card ================= */}
 
@@ -269,15 +270,16 @@ const EngineTechnologySection = () => {
 
 
 
-      {/* Main Container */}
 
-      <div className="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 lg:mt-24 mt-20">
+      {/* Main Container */}
+   
+     <div className="w-full mx-auto px-5 sm:px-8 lg:px-[82px] mt-16 sm:mt-20 lg:mt-24">
 
         {/* =========================
               Heading
         ========================== */}
 
-        <div className="max-w-[552px] mx-auto">
+        <div className="w-full max-w-[552px] mx-auto">
 
           <h2
             className="
@@ -285,10 +287,10 @@ const EngineTechnologySection = () => {
               font-bold
               text-white
               text-center
-              text-[34px]
-              sm:text-[40px]
-              lg:text-[45px]
-              leading-[48px]
+              text-[30px]
+sm:text-[38px]
+lg:text-[45px]
+leading-[1.2]
             "
           >
             Engine & Technology
@@ -300,22 +302,25 @@ const EngineTechnologySection = () => {
               Technology Cards
         ========================== */}
 
-        <div className="mt-16">
+        <div className="mt-12 sm:mt-14 lg:mt-16">
 
           {/* Fixed Width Wrapper */}
 
-          <div className="w-fit mx-auto">
-
-           <div
+          <div className="w-full lg:px-[90px] xl:px-[127px]">
+<div
   className="
     grid
-    grid-cols-1
-    sm:grid-cols-2
-    lg:grid-cols-3
-    gap-y-8
-    lg:gap-y-10
-    gap-x-8
-    justify-items-center
+   grid-cols-1
+sm:grid-cols-2
+xl:grid-cols-[302px_302px_302px]
+
+gap-8
+sm:gap-10
+lg:gap-12
+xl:gap-[56px]
+
+justify-center
+    
   "
 >
 
@@ -324,8 +329,9 @@ const EngineTechnologySection = () => {
                 <div
                   key={index}
                   className="
-                    w-[308px]
-                    h-[156px]
+                   w-full
+max-w-[302px]
+                    min-h-[156px]
                     rounded-2xl
                     border
                     border-[#2B335F]
@@ -395,23 +401,25 @@ const EngineTechnologySection = () => {
         </div>
 
       </div>
+      
             {/* =========================
             Technology Preview
       ========================== */}
 
-      <div className="mt-20 lg:mt-24 px-5 sm:px-8 lg:px-10">
+      <div className="max-w-[1277px] mx-auto px-5 sm:px-8 lg:px-[120px] xl:px-[187px] mt-12 sm:mt-14 lg:mt-24">
 
         {/* Figma Width */}
 
-        <div className="w-fit mx-auto">
+       
 
           <div
             className="
               relative
               w-full
-              lg:w-[1000px]
+              max-w-[1067px]
               overflow-hidden
-              rounded-2xl
+              rounded-xl 
+              sm:rounded-2xl
               border
               border-[#2F365E]
             "
@@ -424,9 +432,10 @@ const EngineTechnologySection = () => {
               alt="Technology Preview"
               className="
                 w-full
-                h-[260px]
-                sm:h-[380px]
-                lg:h-[600px]
+               h-[240px]
+sm:h-[360px]
+md:h-[460px]
+lg:h-[600px]
                 object-cover
               "
             />
@@ -453,28 +462,33 @@ const EngineTechnologySection = () => {
     flex
     items-end
     justify-center
-    pb-8
-    lg:pb-10
+   pb-6
+sm:pb-8
+md:pb-12
+lg:pb-20
     px-6
   "
 >
-  <div className="max-w-[666px] text-center">
+  <div className="w-full max-w-[666px] text-center">
 
     <h3
       className="
         font-playfair
         font-bold
         text-white
-        text-[24px]
-        sm:text-[30px]
-        lg:text-[36px]
-        leading-[40px]
+        text-[22px]
+sm:text-[28px]
+md:text-[32px]
+lg:text-[36px]
+
+leading-[40px]
+        
       "
     >
                 Crafting the Future of Presence
                 </h3>
 
-              </div>
+             
 
             </div>
 
@@ -484,23 +498,29 @@ const EngineTechnologySection = () => {
 
       </div>
      
-     <div className="px-5 sm:px-8 lg:px-10">
+     <div className="px-5 sm:px-8 lg:px-[120px] xl:px-[209px] mt-12 sm:mt-16 lg:mt-20">
         <div className=" relative
-         w-[1000px] 
+         w-full
+max-w-[1020px]
          mx-auto
-          mt-20 
-          lg:mt-24
-           rounded-[48px]
+          
+          
+           rounded-[28px]
+sm:rounded-[36px]
+lg:rounded-[48px]
             border-2 
             border-[#2B335F]
              bg-white/[0.02] 
              backdrop-blur-sm 
-             px-6 
-             sm:px-10
-              lg:px-24
-               py-10
-                sm:py-12
-                 lg:py-16
+           px-5
+sm:px-8
+md:px-10
+lg:px-[96px]
+
+py-8
+sm:py-10
+md:py-12
+lg:py-20
                   text-center " >
                      {/* Quote Icon */} 
                      <span className="
@@ -523,11 +543,11 @@ const EngineTechnologySection = () => {
                                   
                                    {/* Quote */} 
                                    <p className="
-                                    mt-10 
-                                    sm:mt-12
-                                     lg:mt-4
+                                   
+                                     
                                       w-full
-                                       max-w-[828px] 
+                                      w-full
+max-w-[828px]
                                        mx-auto 
                                        font-playfair 
                                        italic 
@@ -542,7 +562,7 @@ const EngineTechnologySection = () => {
                                            "The experience delivered exactly what we were looking for. The level of detail and smooth VR performance made it easy for us to present our project effectively." 
                                            </p> 
                                            {/* Client */} 
-                                           <div className="mt-8 sm:mt-10 lg:mt-12">
+                                           <div className="mt-8 sm:mt-10 lg:mt-10">
                                              <p className=" font-inter text-white text-[20px] sm:text-[22px] lg:text-[24px] leading-[32px] " >
                                                — Client Team
                                                 </p>
@@ -558,12 +578,12 @@ const EngineTechnologySection = () => {
       CTA SECTION
 ========================= */}
 
-<div className="px-5 sm:px-8 lg:px-10 mt-20 lg:mt-24">
+<div className="px-5 sm:px-8 lg:px-10 mt-14 sm:mt-16 lg:mt-20">
 
   <div
     className="
       relative
-      max-w-[1360px]
+      max-w-[1358px]
       mx-auto
       overflow-hidden
       rounded-3xl
@@ -572,11 +592,16 @@ const EngineTechnologySection = () => {
       bg-[#27409333]
      
 
-      px-6
-      sm:px-10
-      lg:px-20
-      py-16
-      lg:py-[80px]
+     
+
+     px-5
+sm:px-8
+md:px-10
+lg:px-[104px]
+
+py-10
+sm:py-14
+lg:py-[80px]
     "
   >
 
@@ -599,16 +624,19 @@ const EngineTechnologySection = () => {
 
       <h2
         className="
-          max-w-[1150px]
+          w-full
+max-w-[1150px]
           font-playfair
           font-semibold
           text-white
           text-center
           tracking-[1px]
-          text-[36px]
-          sm:text-[48px]
-          lg:text-[60px]
-          leading-tight
+          text-[28px]
+sm:text-[40px]
+md:text-[48px]
+lg:text-[60px]
+
+leading-[1.2]
         "
       >
         Build Immersive Real Estate Solutions
@@ -616,16 +644,20 @@ const EngineTechnologySection = () => {
 
       {/* Description */}
 
-     <div className="w-full flex justify-center mt-6">
-  <div className="w-[720px]">
+     <div className="w-full flex justify-center mt-7 lg:px-[209px]">
+  <div className="w-full max-w-[720px]">
     <p
       className="
         font-inter
         font-normal
         text-center
         text-white/85
-        text-[18px]
-        leading-[29.25px]
+        text-[16px]
+sm:text-[17px]
+lg:text-[18px]
+
+leading-7
+lg:leading-[29px]
       "
     >
       Partner with Abhiwan Technology to create high-quality 3D virtual tours,
@@ -638,7 +670,7 @@ const EngineTechnologySection = () => {
 
       <div
         className="
-          mt-10
+          mt-7
           flex
           flex-col
           sm:flex-row
@@ -653,7 +685,8 @@ const EngineTechnologySection = () => {
           className="
             w-full
             sm:w-[227px]
-            h-[66px]
+            h-[58px]
+sm:h-[66px]
             rounded-xl
             bg-[#4964FF]
             text-white
@@ -682,6 +715,7 @@ const EngineTechnologySection = () => {
             font-inter
             font-medium
             text-[18px]
+            
             transition-all
             duration-300
             hover:bg-white
